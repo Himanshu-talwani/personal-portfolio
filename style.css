@@ -32,7 +32,41 @@
     margin: 0 10px;
     position: relative;
   }
-  
+  /* Header Resume Button */
+.resume-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    background: #00c853;
+    color: #ffffff !important;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 6px;
+    border: 2px solid #00c853;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.resume-btn:hover {
+    background: transparent;
+    color: #00c853 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 200, 83, 0.2);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .resume-nav {
+        margin: 15px 0;
+    }
+
+    .resume-btn {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+}
   .navbar-nav .nav-link:hover,
   .navbar-nav .nav-link.active {
     color: rgb(0, 255, 0) !important;
