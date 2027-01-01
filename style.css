@@ -734,9 +734,41 @@ p{
       width: 100%;
       justify-content: space-between;
     }
+        /* Dark Mode - Mobile Padding */
+@media (max-width: 768px) {
+    body.dark section {
+        padding: 60px 20px;
+    }
+
+    body.dark .ht-container {
+        padding: 20px;
+    }
+
+    body.dark .ht-panel-container {
+        padding: 20px;
+    }
+
+    body.dark .ht-about-content {
+        padding: 10px;
+    }
+
+    body.dark .skill-card {
+        padding: 25px 20px;
+    }
+
+    body.dark .project-card .card-body {
+        padding: 15px;
+    }
+
+    body.dark .contact-info {
+        padding: 10px;
+    }
+}
     
     .ht-toggle-btn {
       flex: 1;
       text-align: center;
     }
   }
+
+
